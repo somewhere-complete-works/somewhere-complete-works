@@ -83,7 +83,7 @@ They document the artistic development of Somewhere without asserting an indepen
 - [Season 2](Book1-Season2.md)
 
 #### Season 3
-- ...
+- [Season 3](Book1-Season3.md)
 
 #### Season 4
 - ...
