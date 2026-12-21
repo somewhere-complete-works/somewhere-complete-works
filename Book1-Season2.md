@@ -45,7 +45,6 @@
 - Song 40 — [Carole's Crown](#song-40--caroles-crown)
 - Song 41 — [The Pilgrimage of Emma](#song-41--the-pilgrimage-of-emma)
 - Song 42 — [When Emma Wakes](#song-42--when-emma-wakes)
-
   
 ---
 
