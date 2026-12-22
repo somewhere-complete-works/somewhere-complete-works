@@ -1428,15 +1428,906 @@ There’s a shadow…
 There’s a shadow…  
 In gold.
 
+---
 
+### Song 27 — The Secrets I Keep - from Jo’s Point of View
 
+(Verse 1) 
+Whispers in silk, secrets in wine, I walked the marble halls by design. Your crown’s been stolen, Geoffrey, by ghosts — Augustus reborn, wearing Vespasian’s coat. He poisoned the water, not you, not fate, He vanished, changed faces, and opened the gate.  
 
+(Pre-Chorus) 
+They built gods from metal, wisdom in wires, Alexander burns with conquest fires, Socrates questions, Michelangelo dreams, Wu Zetian plots in shadows unseen.  
 
+(Chorus) 
+But instead of peace, they fractured the night, Philosophers turning to warriors in fight. Cleopatra rose with a daggered smile, Made the clans bow — just for a while. Freedom she promised, rebellion she fed, And Carole, blind in love, followed where it led.  
 
+(Verse 2)
+She carries his heir, Geoffrey — a child on the throne, An empire of mirrors, ambition on loan. I watched them twist, power devour, Her science made gods that slipped from her power.  
 
+(Pre-Chorus) 
+Cleopatra the clever, queen of divide, She broke the balance, stood at their side. Clans and rebels, telepaths too, All danced to her tune, while Vespasian withdrew. 
 
+(Chorus) 
+Instead of order, they shattered the walls, Debates turned to blood in palace halls. Carole awoke with horror and flame, Joined Richard and the minds he’d reclaimed. They fought through chaos, smoke, and cries, But she didn’t yet see through Vespasian’s lies.  
 
+(Bridge) 
+I sat by his side, his velvet disguise, A courtesan’s ear, a spy’s watching eyes. Prototype 9, his double confined, While the real serpent slipped from the bind 
 
+(Outro) Whispers in silk, secrets in wine, I walked the marble halls by design. Your crown’s been stolen, Geoffrey, by ghosts — Augustus reborn, wearing Vespasian’s coat. He poisoned the water ...
+
+---
+
+### Song 28 — Jo’s Confession: Carole Becomes Queen
+
+(Verse 1)
+In the shadow of towers crumbling,
+Jo whispered truths through monastery walls.
+Once the courtesan of a tyrant’s hunger,
+She watched his rise, she felt his fall.
+Vespasian’s mask — Augustus beneath,
+Poisoned waters, secrets deep.
+Jo turned away from the hollow throne,
+Carried the truth to Geoffrey alone.
+
+(Chorus)
+No friend of Carole’s, no secret trust,
+Geoffrey listened, cautious, just.
+Jo’s betrayal broke the chain,
+Carole’s moment to reclaim.
+And Cleopatra — not just a mind,
+But a test by Carole, by design.
+Created to see if rule could stand,
+In humanoid hearts and minds, unmanned.
+
+(Verse 2)
+Cleopatra rose with cunning grace,
+United rebels, clans displaced.
+Philosophies clashed, alliances burned,
+A world undone, trust overturned.
+But chaos was part of Carole’s plan —
+To see what power did to man.
+Through conflict’s storm, the truth came clear:
+No ruler’s throne could stand on fear.
+
+(Chorus)
+No friend of Carole’s, Geoffrey aside,
+A king in hiding, nowhere to confide.
+Jo’s courage cleared the way,
+Carole rose at break of day.
+Cleopatra — more than AI,
+A test of loyalty under sky,
+Born to challenge, made to see
+Who among them could rule wisely.
+
+(Bridge)
+Vespasian’s mask was stripped away,
+His crimes exposed at break of day.
+Prototype 9 took his place,
+While Carole met the world with grace.
+In her arms, the child she'd bear,
+A future fragile, beyond compare.
+The city healed through fire and fight,
+A queen emerged to lead with light.
+
+(Final Chorus)
+No friend of Carole’s, Geoffrey afar,
+Only a witness beneath the star.
+Jo’s confession shook the throne,
+Carole stood, but stood alone.
+And Cleopatra — not just machine,
+A mirror of ambition keen,
+A test of power, loyalty tried,
+A queen’s creation, justified.
+
+(Final Chorus)
+No friend of Carole’s, Geoffrey afar,
+Only a witness beneath the star.
+Jo’s confession shook the throne,
+Carole stood, but stood alone.
+And Cleopatra — not just machine,
+A mirror of ambition keen,
+A test of power, loyalty tried,
+A queen’s creation, justified
+
+---
+
+### Song 29 — Shattered Mirrors
+
+(Verse 1)
+In the heart of chaos, under battle’s cry,
+Steel and drums clashed beneath a fractured sky.
+I stood among the warriors, lost in time’s cruel play,
+While shadows danced in echoing screams that would not stay.
+
+Carole’s eyes held sorrow, her gaze heavy with regret,
+As the ancient city trembled, caught in a fate unmet.
+The old order crumbled, and hope was torn apart—
+Yet a whisper in the darkness struck a chord within my heart.
+
+(Pre-Chorus)
+A thousand voices murmured soft, “You were not meant to be,
+Bound by chains of past and pain—release your memory.”
+The air grew thick with secrets, the world began to sway,
+And in that shivering moment, time began to fray.
+
+(Chorus)
+Shattered mirrors on the wall, reflecting lives untold,
+The sky split open, secrets break, as destiny unfolds.
+I felt the pull of endless night, a whisper drawing near—
+Then I vanished in the silence, leaving only fear.
+
+(Verse 2)
+The ground beneath me melted, turned to shifting sand,
+Visions of forgotten empires slipped right through my hand.
+Faces of the fallen glowed, their eyes an ancient plea,
+Reminding me of battles past and what was meant to be.
+
+In that surreal, fleeting heartbeat, echoes blurred with light,
+A final call, a cosmic shift, the end of endless night.
+I heard the words that sealed my fate, like a promise from afar,
+“You were never meant to stay here—awake, become who you are.”
+
+(Chorus)
+Shattered mirrors on the wall, a thousand voices cry,
+The world dissolves, the echoes rise, and I am forced to fly.
+Into the void of endless dreams, where past and future merge—
+I vanish in the breaking dawn, as time itself diverges.
+
+(Bridge)
+And in that final, fleeting second, my soul was set adrift,
+Between the shards of memories, a cosmic, timeless shift.
+I leave behind this burning war, this city’s final rhyme—
+To chase the whisper of a truth beyond the bounds of time.
+
+(Outro)
+The mirrors shatter, silence falls,
+I fade away as darkness calls.
+No trace remains of who I was—
+I’ve crossed the threshold, without a pause.
+
+---
+
+### Song 30 — Crossing Thresholds
+
+(Verse 1)
+A fractured sky, a blurred cascade,
+Fingers reach but can't evade.
+The echoes call, but there's no sound,
+I step through voids where time is found.
+
+(Pre-Chorus)
+The rhythm stutters, then breaks apart,
+The past and future share one heart.
+I lose my way, but find my soul,
+A thousand pieces make me whole.
+
+(Chorus)
+Shattered mirrors on the wall,
+A thousand voices, all recall.
+Time is torn, and all is gone,
+I fade away but carry on.
+Into the void, I slip and fall,
+A new world waits, and I hear the call.
+
+(Bridge – Spoken)
+Zeno's Voice (distorted, glitchy):
+"You’ve crossed the threshold... Let it be known.
+You’re not the first to wander through the unknown.
+The past is a shadow, the future unfolds,
+But you... Richard... are here to reclaim what’s untold."
+
+(Chorus)
+Shattered mirrors on the wall,
+A thousand voices, all recall.
+Time is torn and all is gone,
+I fade away, but carry on.
+Into the void, I slip and fall,
+A new world waits, and I hear the call.
+
+(Outro – Instrumental with fading echoes)
+Zeno's Voice (fading, haunting):
+"Welcome... Richard... to what lies ahead..."
+
+(Chorus)
+Shattered mirrors on the wall,
+A thousand voices, all recall.
+Time is torn, and all is gone,
+I fade away but carry on.
+Into the void, I slip and fall,
+A new world waits, and I hear the call
+
+---
+
+### Song 31 — Vanished in the Wind
+
+(Introduction)
+In the year Queen Carole took her throne,
+The city trembled, torn by war.
+The banners rose, the swords were drawn,
+The echoes rang of kings before.
+
+The old king’s men, with fire and steel,
+Marched to reclaim what once was theirs.
+They swore to bring the kingdom back,
+To silence change, to clear the air.
+
+But battle knows no rightful hand,
+No past to mend, no tale complete.
+And when the dust had settled down,
+Two men had vanished, lost in sleep…
+
+(Verse 1 – Carole’s Perspective)
+The banners fell in the morning light,
+Smoke still curled from the fields of fight.
+The city stood, the throne was mine,
+But shadows stretched across the line.
+
+They searched the rivers, they searched the stone,
+For the man who fought but stood alone.
+The ground was stained, the walls ran red,
+But no one found the man who bled.
+
+(Chorus – Both Carole & Emma)
+Oh, tell me where the lost ones go,
+When time unravels, when fate won’t show.
+The wind took names, the dust took men,
+And left us chasing ghosts again.
+
+(Verse 2 – Emma’s Perspective)
+I dreamed he called from far away,
+His voice like echoes caught in clay.
+I walked the streets where we once spoke,
+His footprints faded into smoke.
+
+His books untouched, his door still closed,
+A presence felt but never shown.
+If time had hands, it pulled him tight,
+And left me grasping at the night.
+
+(Chorus – Both Carole & Emma)
+Oh, tell me where the lost ones go,
+When time unravels, when fate won’t show.
+The wind took names, the dust took men,
+And left us chasing ghosts again.
+
+(Bridge – The Mystery Grows)
+The dungeons whispered, the rivers lied,
+Even the seers were misty-eyed.
+The mirrors cracked but would not tell,
+Where Richard fell, where Geoffrey fell.
+
+A king in chains, a queen alone,
+A child born under a shattered throne.
+The past won’t sleep, the roads unwind,
+But still, we search—we’re running blind.
+
+(Final Chorus – Both Carole & Emma)
+Oh, tell me where the lost ones go,
+When time unravels, when fate won’t show.
+The wind took names, the dust took men,
+And left us chasing ghosts again.
+
+(Outro – A question left unanswered)
+Somewhere beyond the reach of dawn,
+Two names are whispered, two men gone.
+One to the echoes, one to the past,
+And we are left… still searching, still lost.
+
+(Bridge – The Mystery Grows)
+The dungeons whispered, the rivers lied,
+Even the seers were misty-eyed.
+The mirrors cracked but would not tell,
+Where Richard fell, where Geoffrey fell.
+
+A king in chains, a queen alone,
+A child born under a shattered throne.
+The past won’t sleep, the roads unwind,
+But still, we search—we’re running blind.
+
+(Final Chorus – Both Carole & Emma)
+Oh, tell me where the lost ones go,
+When time unravels, when fate won’t show.
+The wind took names, the dust took men,
+And left us chasing ghosts again.
+
+(Outro –  A question left unanswered)
+Somewhere beyond the reach of dawn,
+Two names are whispered, two men gone.
+One to the echoes, one to the past,
+And we are left… still searching, still lost.
+
+---
+
+### Song 32 — No Yesterday, No Tomorrow
+
+(Intro – Spoken Word)
+
+"You’ve been gone a long time." "No yesterday. No tomorrow. Just now." "Tell me—do you hear the music?"
+
+(Verse 1)
+
+Footsteps echo, streets unknown, Neon flickers, but I’m alone. A song drifts from a passing car, Like a voice I knew but lost to stars. Faces move like shadow plays, City breathes in plastic haze. I reach for something, but it fades, Like echoes lost in time’s cascade.
+
+(Pre-Chorus)
+
+A billboard speaks, says, “Remember your name,” But all I recall is a whisper in flames. The melody pulls me, I follow the sound, A past I can't touch, a world spinning round.
+
+(Chorus)
+
+No yesterday, no tomorrow, Just a song that feels like home. Lost in echoes, time is hollow, But the rhythm pulls me on.
+
+(Verse 2)
+
+A stranger watches from the bar, Eyes like a puzzle, old as scars. He strums a chord, a blue refrain, Says, “You’ve been here before the rain.” I shake my head—No, I’m new. He laughs, “You’re just passing through.” A cigarette burns, a note is played, The past and future start to fade.
+
+(Pre-Chorus)
+
+A vinyl spins with a song I once knew, But the words slip by like smoke in the blue. The melody pulls me, I follow the sound, A past I can't touch, a world spinning round.
+
+(Chorus) No yesterday, no tomorrow, Just a song that feels like home. Lost in echoes, time is hollow, But the rhythm pulls me on.
+
+(Instrumental)
+
+(Bridge)
+
+A stranger watches from the bar, Eyes like a puzzle,  a world spinning round.
+
+(Chorus)
+
+No yesterday, no tomorrow, Just a song that feels like home. Lost in echoes, time is hollow, But the rhythm pulls me on.
+
+(A voice—maybe a legendary musician, or just a strange old soul—whispers:)
+
+"You don’t need a map. The song will find you."
+
+(Outro) The mirrors shatter, silence falls, I fade away as darkness calls. No trace remains of who I was— I’ve crossed the threshold, without a pause. No trace remains of who I was— I’ve crossed the threshold, without a pause.
+
+---
+
+### Song 33 — Remember the Echoes
+
+(Verse 1)
+
+City hums, a restless dream, Neon rivers, headlights stream. Raindrops paint the pavement wide, But something pulls me from inside.  A whisper lingers in my mind, "No map, no road—just seek, you'll find." A faded flyer on the wall, A name I know, yet not at all.
+
+(Pre-Chorus)
+
+Fingertips touch ink and rain, A spark, a shadow, a flash of pain. Drums in fire, voices cry, A song that lives though time may die.
+
+(Chorus)
+
+Remember the echoes, remember the sound, Lost in the static, but still underground. Faces I’ve never known call me home, But time is a circle, and I walk alone.
+
+(Verse 2)
+
+Red light flickers, doors swing wide, Bassline trembles, beats collide. A voice like thunder, sharp as steel, Sings a song that makes me feel—  Like I’ve been here, like she knows, Like the melody already flows. The crowd is blind, but I can see— She’s singing something meant for me.
+
+(Pre-Chorus)
+
+Notes unravel, past and now, One lost verse I can’t allow. Smoke and echoes twist and bend, A past I left that won’t transcend.
+
+(Chorus)
+
+Remember the echoes, remember the sound, Lost in the static, but still underground. Faces I’ve never known call me home, But time is a circle, and I walk alone.
+
+(Bridge – Instrumental)
+
+(Chorus)
+
+Remember the echoes, remember the sound, Lost in the static, but still underground. Falling through time, but hearing the tune, The song will find me—I’ll find it soon.
+
+(Outro)
+
+A thousand voices, a hidden refrain... A door I stepped through, but never again. Selene is singing, but through the haze, Another voice calls me, lost in the maze...
+
+---
+
+### Song 34 — Song Beneath the Song
+
+(Verse 1)
+
+Well, the lights burned low and the air was thick,
+
+The crowd was swayin’, time moved quick.
+
+Selene took the stage with fire in her eyes,
+
+Sang a song that cut through all his lies.
+
+Richard stood there, frozen still,
+
+Like he knew her name but couldn’t feel.
+
+(Chorus)
+
+There’s a song beneath the song, a name he can’t recall,
+
+A face lost in the echoes, callin’ through the hall.
+
+The past is a shadow, the future ain’t real,
+
+But the melody’s whisperin’, tellin’ him to feel.
+
+(Verse 2)
+
+Xeno’s watchin’ with a sly little grin,
+
+Plays a note sharp enough to cut through skin.
+
+Sees the way the music pulls him deep,
+
+Like a dream that wakes you from your sleep.
+
+The strings hum low, the speakers moan,
+
+He’s been here before but not alone.
+
+(Chorus)
+
+There’s a song beneath the song, a name he can’t recall,
+
+A face lost in the echoes, callin’ through the hall.
+
+The past is a shadow, the future ain’t real,
+
+But the melody’s whisperin’, tellin’ him to feel.
+
+(Bridge)
+
+The neon flickers, then fades to black,
+
+A firelight flickers, he’s driftin’ back.
+
+There’s another voice, another time,
+
+A queen once sang this same old rhyme.
+
+Selene keeps singin’, her hands grip tight,
+
+Like she’s holdin’ back a ghost tonight.
+
+There’s a song beneath the song, a name he can’t recall,
+
+A face lost in the echoes, callin’ through the hall.
+
+The past is a shadow, the future ain’t real,
+
+But the melody’s whisperin’, tellin’ him to feel
+
+---
+
+### Song 35 — Chamber of Lost Songs
+
+(Intro)
+"You hear that?"
+"Yeah, you hear it too, don’t you?"
+"It’s the past comin' through the speakers, slowly rewinding."
+"You sure this ain’t déjà vu?"
+
+(Verse 1 )
+The club’s empty now, but the air still feels thick,
+With the ghosts of the night, and the sounds that stick.
+A song ain’t just notes, it’s a thread, a lifeline,
+Runnin' through the bones like a secret of time.
+
+Selene had fire, I swear I’ve seen that glow,
+Eyes that see through you, make you question what you know.
+She sang like she was callin' me back from the dead,
+Like the tune held the truth that I ain't heard yet.
+
+(Pre-Chorus)
+Who wrote this? Who played this?
+Who carved my name in the echoes that fade?
+Who knew this? Who framed this?
+Who kept the past locked in the melody’s shade?
+
+(Chorus )
+Oh, the past don’t fade, it just lingers in the groove,
+In the hum of the needle, in the static it moves.
+It’s the song they erased, but it’s stuck in the flow,
+It’s the chamber of lost songs, don’t you know?
+
+(Verse 2 )
+I step through the door, the hallway’s alive,
+Lights flicker, shadows start to thrive.
+Xeno’s watching, glass in his hand,
+Eyes that know more than I understand.
+
+Selene leans forward, like she’s been waitin' on me,
+Her smile’s a question, her gaze a key.
+I don’t know if I’m ready, but I know I’ve been here,
+This ain’t just a tune—this is the sound of fear.
+
+(Pre-Chorus)
+Who wrote this? Who played this?
+Who carved my name in the echoes that fade?
+Who knew this? Who framed this?
+Who kept the past locked in the melody’s shade?
+
+(Bridge)
+She drops the needle, and I feel it rewind,
+I see firelight flash, a different time in my mind.
+I was someone else, in a place that’s long gone,
+But the song is the same—yeah, the song’s been all along.
+
+(Chorus)
+Oh, the past don’t fade, it just lingers in the groove,
+In the hum of the needle, in the static it moves.
+It’s the song they erased, but it’s stuck in the flow,
+It’s the chamber of lost songs, don’t you know?
+
+(Outro)
+"You hear that?"
+"Yeah, I hear it. You feel it too?"
+"It’s not just a song, man. It’s the past in the wires."
+"That’s the sound you can’t forget."
+
+(Gunshot)
+
+---
+
+### Song 36 — The Man She Remembers
+
+[Intro – Whispered Echoes, Piano & Strings]
+
+[Verse 1 –David]
+She asks me where the moon goes
+When it hides behind the trees
+She points to shadows on the wall
+Says, “He used to dance with me”
+I hold her close and whisper,
+"He's somewhere stars can see..."
+But the night keeps playing silence
+Where his song used to be
+
+[Chorus – Emma]
+He’s the man she remembers
+With a laugh like summer rain
+He would spin her through the garden
+In a world untouched by pain
+Though he's vanished from the morning
+He's still written in her eyes
+In the echoes of her giggle
+In the softest lullabies
+
+[Verse 2 – David]
+I tell her stories, carve his name
+In the wood outside her door
+She traces every letter
+As if she’s seen them all before
+He never was her father
+But he loved her just the same
+And sometimes I think she hears him
+When I can’t recall his name
+
+[Bridge – Instrumental Break]
+(Lush orchestral build with layered harmonies
+Ethereal choir softly sings a variation of the chorus melody
+A delicate child’s voice hums the melody from Richard’s old world — a musical motif returning)
+
+[Verse 3 – David]
+She dreams of golden rivers
+Of a place she’s never been
+She wakes up calling softly,
+“Tell the wind to bring him in…”
+And though I can’t explain it
+I still leave the window wide
+Because a part of him still lingers
+In the warmth she holds inside
+
+[Final Chorus – Emma]
+He’s the man she remembers
+Not a ghost, not just a name
+In the pause between her questions
+In the way she plays the game
+He’s the kindness in her silence
+He's the spark behind her eyes
+The one who left too early
+But never said goodbye
+
+[Outro – Whispered Echo]
+(Geneviève):
+"The man with the music... he smiled at me." 
+
+---
+
+### Song 37 — The Shot That Echoes
+
+Richard's Time, In the room of lost songs, where silence thickens, A shot rings out, its echo cuts through the mist, Richard, alone in a war not his own, Fighting shadows of a throne he can't reclaim. The past is fractured, scattered in his mind, But in that moment, he knows he's running out of time. The gunshot travels through his soul, A warning to the ones who still hold control. A flash of memory, a battle once lost, Now in the present, echoes of the cost. 
+
+Carole's Time, In Carole's palace, shadows start to quake, The earth trembles, the air begins to shake, Flocks of birds turn on their wings, And Will, in a trance, starts hearing things. 
+
+The universe is bending, the fabric worn thin, Something from Richard’s world bleeds into hers within, A pulse, a tremor, a crack in the song, As time’s boundaries slip, and right goes wrong. 
+
+Emma's Time, In the quiet of Emma’s world, something stirs, Geneviève wakes, her eyes full of wonder, "I heard the music crack," she says aloud, Emma’s heart skips, a shift through the cloud. 
+
+Emma's Time, In the quiet of Emma’s world, something stirs, Geneviève wakes, her eyes full of wonder, "I heard the music crack," she says aloud, Emma’s heart skips, a shift through the cloud. Emma and David exchange a knowing glance, The threads of reality now start to dance, A crack in time, a thread undone, The gunshot’s echo has only just begun. 
+
+From past to present, echoes collide, A shot that rings across the tide, Richard’s struggle, Carole’s plea, Emma’s vision, a broken key. The timelines twist, but the song remains, A shot that echoes through all our veins
+
+---
+
+### Song 38 — The Echo We Carry
+
+Verse 1 — Richard’s Timeline
+He woke with blood upon his hands,
+But the wound was never his.
+The walls were singing broken hymns,
+A name fell from his lips: Selene.
+In the quiet where the chamber bled,
+He found a book, too old to read,
+But a child’s voice echoed in his head—
+“They know you where you’ve never been.”
+
+Verse 2 — Carole’s Timeline
+A tremor split the palace floor,
+The birds flew back across the sky.
+The Queen held Will, asleep no more,
+His pupils wide, his mouth a sigh.
+A sage approached, dust on his cloak,
+“This echo's old — from Geoffrey’s time.
+It broke the air, and none awoke,
+But shadows walked beyond the line.”
+
+Verse 3 — Emma’s Timeline
+Geneviève rose from her dream,
+“Mama, I heard the music crack.”
+She drew a shape she’d never seen—
+David froze, and whispered back:
+“I saw this once, in years before.
+A sign, they said, of time gone wrong.”
+Emma turned, the light grew sore,
+“It’s starting now — the pull is strong.”
+
+Bridge – Three Timelines Intertwine
+Three lights flicker in the fold,
+Three hearts beat against the tide,
+A thread pulled tight from young to old,
+Where memory and truth collide.
+The echo’s not a sound alone,
+It’s the soul remembering home.
+And every breath, and every lie,
+Returns to where the echoes cry.
+
+Outro — Fade into Mystery
+Selene… Selene…
+They know you… where you’ve never been.
+
+---
+
+### Song 39 — Selene in the Mirror Maze
+
+[Intro – Whispers in the dark, like voices in her head]
+Echoes of him… echoes of me… something waking… beneath the memory…
+
+[Verse 1]
+She walks through the walls beneath the ground
+Where silver glass remembers sound
+Each step, a version of her life
+Each breath, a name she left behind
+
+[Chorus]
+Mirrors lie / but they never forget
+She sees herself / in every regret
+But one mirror turns and shows his eyes
+And she knows / the story never died
+
+[Verse 2 ]
+A girl with fire, a queen with shame
+A spy, a child, a face with no name
+All her lives lined side by side
+But only one / still burns inside
+
+[Bridge]
+In the seventh corridor, where the lights don’t flicker,
+I found the mirror that didn’t show me.
+It showed… him. Richard. Still dreaming.
+And I whispered—
+“You weren’t supposed to remember.”
+
+[Final Chorus]
+He walks the thread / between the scenes
+Wakes in the dust / of broken dreams
+I loved him once / across all time
+And I feel him now / just behind mine
+
+[Outro]
+He was never meant to remember…
+But now…
+He will.
+
+---
+
+### Song 40 — Carole's Crown
+
+(Intro )
+Echoes of him… echoes of me…
+A tremble in the stone, for all the world to see…
+Something waking… beneath the memory…
+The cradle shook… a whispered plea…
+
+(Verse 1 )
+She walks the palace in barefoot silence,
+Velvet halls where secrets sleep.
+A step, a version, defying violence,
+Each breath a promise she must keep.
+The night still echoes, a weight on her crown,
+Where silver glass remembers sound.
+Past the room she locked, and never dared unlock,
+Where melodies of love once met the clock.
+
+(Chorus)
+Mirrors lie, but they never forget,
+She sees herself in every regret.
+But one mirror turns, and shows his eyes,
+And she knows the story never died.
+This is not the world I dreamed for you,
+But I will hold it, broken, till it blooms anew.
+
+(Verse 2 )
+A girl with fire, a queen with shame,
+A spy, a child, a face with no name.
+All her lives lined side by side, a ghostly row,
+But only one still burns, a familiar glow.
+Outside, the stars are flickering strangely,
+Birds circle wrong, a haunting change.
+The courtiers speak in tongues and riddles deep,
+But the weight of kingdoms, she will keep.
+
+(Bridge)
+In a golden corridor, where shadows softly creep,
+I did not ask for power, while the silent palace sleeps.
+It sat in my hands like a flame, a burning, lonely fire.
+But I whispered your name… amidst the rising pyre.
+(Whispered) You weren’t supposed to remember…
+
+(Final Chorus)
+He walks the thread, between the scenes we knew,
+Wakes in the dust, of broken dreams, it’s true.
+I loved him once, across all fractured time,
+And I feel him now, just behind mine.
+This is not the love I dreamed for you,
+But I will shape it out of what is true.
+
+(Outro)
+The crown I wear is cracked… but it still gleams.
+And still, I dream…
+(Whispered) He wasn’t supposed to wake…
+(Even softer whisper) but he has.” 
+
+Listener’s Note – Carole’s Crown.
+
+She was an artist before a queen. A mother before a ruler. A woman before becoming memory. At dawn, Queen Carole walks alone. The tremor she felt shook more than stone—it stirred time. Somewhere, the man she once loved may be waking. Nearby, her son Will stirs, sensing echoes he cannot yet name. This song is her confession—tender, haunted, and resolute. A lullaby for a kingdom built on fractured love, and a vow whispered across centuries.
+
+---
+
+### Song 41 — The Pilgrimage of Emma
+
+(Intro)
+I walked through ruins time forgot,
+Stone beneath the sky still hot.
+The stars above had names they whispered,
+In a child’s breath, the echoes shimmered.
+
+(Verse 1 )
+Through mist and vine, we three did go,
+My love, my child, through winds that know.
+Marie in white, her hands aglow,
+Spoke of light the dark can’t slow.
+
+Then Leo sketched the sky in flame,
+And saw our daughter speak his name.
+"She carries songs from time’s first fire,
+Protect her well—her path climbs higher."
+
+(Chorus)
+This is the place the dreams began,
+Not in sleep, but where we stand.
+Through ancient doors and silent halls,
+I found the voice that always calls.
+Not mine alone — not mine alone,
+But born of her, of blood, of stone.
+
+(Verse 2)
+Elizabeth stood in the throne of glass,
+Said “Courage bends but always lasts.”
+Her crown was made of aching years,
+But strength still gleamed beneath her tears.
+
+And Homer sang of fire and sea,
+His verses shaped the path for me.
+"Your child will carry what we knew,
+And dreams will guide her, clear and true."
+
+(Bridge)
+It wasn’t madness, it wasn’t fate,
+The dreams were doors, a hidden gate.
+And every whisper in her sleep,
+Was memory the earth still keeps.
+
+(Final Chorus)
+This is the place the dreams began,
+Not in sleep, but where we stand.
+She is the key I could not find,
+The song that echoes through all time.
+My heart, my guide, my truth, my flame—
+I see the stars call out her name.
+
+(Outro )
+Geneviève hums a lullaby echoing the ancient melody heard in Emma’s dream
+
+---
+
+### Song 42 — When Emma Wakes
+
+(Lynchian mood + poetic clarity + emotional warmth)
+
+[Intro – Emma, half-speaking, half-singing over shimmering ambient textures]
+I kept the notes.
+Every sound, every echo.
+Dreams are records, too.
+They just play in silence.
+But this one… this one has a melody.
+
+[Verse 1 – Emma, tender and lucid]
+She breathes slow in her sleep,
+A tiny fist curled like a secret to keep.
+Her breath is the rhythm of stars in retreat,
+And I watch, knowing I won’t fall back asleep.
+
+The dream keeps humming—it knows my name,
+It stitched our lives like threads in a flame.
+David says I speak in tongues at night,
+But I only remember shadows… and light.
+
+[Verse 2 ]
+You chase the symbols, I read the signs,
+We’re both chasing meaning in broken lines.
+But when she said “the music cracked,” I knew—
+Time wasn’t ours anymore. It moved with you.
+
+I held her close, I watched your face,
+You vanished like breath, without a trace.
+But still, I feel your presence near—
+In lullabies only Geneviève can hear.
+
+[Chorus – Emma, intimate]
+This is not madness.
+This is not fate.
+It’s the ache of memory we didn’t create.
+But we remember.
+Even if we ache.
+Love leaves marks…
+Even in dreams we fake.
+
+[Bridge – Geneviève]
+Tell me the story where no one dies.
+Where we sing the sky back into rise.
+Where Mama wakes, and Daddy stays,
+And Richard laughs in the firelight haze…
+
+[Verse 3 – Emma]
+I don’t know what’s real.
+But I know what’s true.
+And that’s you, Geneviève.
+And David, too.
+
+If this is the dream, let me shape it right—
+With a voice that sings and a hand that writes.
+Even if the world forgets his face,
+We’ll build a memory… that time can’t erase.
+
+[Final Chorus –Emma]
+This isn’t the end.
+It never was.
+The dream keeps breathing because we trust.
+Not in gods. Not in time.
+But in love,
+Etched in the silence that wakes us up.
+
+[Outro – Geneviève’s voice]
+Tell me the story again, Mama.
+The one where we all… wake up.
 
 
 
