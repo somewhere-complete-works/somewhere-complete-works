@@ -2,6 +2,52 @@
 
 #### Season 4
 
+**Songs List**
+- Song 1 — [What Day Is It?](#song-1--what-day-is-it)
+- Song 2 — [Where Were You, David?](#song-2--where-were-you-david)
+- Song 3 — [Solene Still Believes](#song-3--solene-still-believes)
+- Song 4 — [The Garden's Pulse](#song-4--the-gardens-pulse)
+- Song 5 — [The Boy in the Pathless Forest](#song-5--the-boy-in-the-pathless-forest)
+- Song 6 — [The Woman Who Forgot Her Name](#song-6--the-woman-who-forgot-her-name)
+- Song 7 — [Jane in the Shadow Archive](#song-7--jane-in-the-shadow-archive)
+- Song 8 — [Solana’s Walk Between Worlds (R'n'B)](#song-8--solanas-walk-between-worlds-rnb)
+- Song 9 — [Solana’s Walk Between Worlds (ArtRock)](#song-9--solanas-walk-between-worlds-artrock)
+- Song 10 — [The First Note](#song-10--the-first-note)
+- Song 11 — [Candidate Zero](#song-11--candidate-zero)
+- Song 12 — [The Procession of the Taken](#song-12--the-procession-of-the-taken)
+- Song 13 — [David in the Blackout](#song-13--david-in-the-blackout)
+- Song 14 — [The Room Without Windows](#song-14--the-room-without-windows)
+- Song 15 — [The Villa at Delphi](#song-15--the-villa-at-delphi)
+- Song 16 — [Demeter's Shadow](#song-16--demeters-shadow)
+- Song 17 — [The Ghost and the Throne](#song-17--the-ghost-and-the-throne)
+- Song 18 — [The Ghost and the Throne (Instrumental)](#song-18--the-ghost-and-the-throne-instrumental)
+- Song 19 — [The Acquaintance](#song-19--the-acquaintance)
+- Song 20 — [The Map of Shadows](#song-20--the-map-of-shadows)
+- Song 21 — [Signals Beneath the Sea / Night Descent](#song-21--signals-beneath-the-sea--night-descent)
+- Song 22 — [The Silent Port/The light Beneath](#song-22--the-silent-portthe-light-beneath)
+- Song 23 — [The Door Below](#song-23--the-door-below)
+- Song 24 — [The Breath of the Glass, Part 1 & Part II (Instrumental)](#song-24--the-breath-of-the-glass-part-1--part-ii-instrumental)
+- Song 25 — [The Memory Vault](#song-25--the-memory-vault)
+- Song 26 — [The Ghost Protocol](#song-26--the-ghost-protocol)
+- Song 27 — [The Mirror Dive](#song-27--the-mirror-dive)
+- Song 28 — [Council of Light](#song-28--council-of-light)
+- Song 29 — [The Eight Revenant](#song-29--the-eight-revenant)
+- Song 30 — [The Rift](#song-30--the-rift)
+- Song 31 — [The Garden Reborn](#song-31--the-garden-reborn)
+- Song 32 — [The Trial of Truth](#song-32--the-trial-of-truth)
+- Song 33 — [The Erasure Room](#song-33--the-erasure-room)
+- Song 34 — [The Voice and the Vow](#song-34--the-voice-and-the-vow)
+- Song 35 — [The Child on the Shore](#song-35--the-child-on-the-shore)
+- Song 36 — [Afterlight](#song-36--afterlight)
+- Song 37 — [The Echo Index](#song-37--the-echo-index)
+- Song 38 — [The Song of the Erased Revelation](#song-38--the-song-of-the-erased-revelation)
+- Song 39 — [The Quiet Sea](#song-39--the-quiet-sea)
+- Song 40 — [The Laughing Room](#song-40--the-laughing-room)
+- Song 41 — [The Moment I Wasn't Needed](#song-41--the-moment-i-wasnt-needed)
+- Song 42 — [When She Stopped Carrying (The Grammar Stops)](#song-42--when-she-stopped-carrying-the-grammar-stops)
+- Song 43 — [The Day After Everything](#song-43--the-day-after-everything)
+
+---
 ---
 
 ### Song 1 — What Day Is It?
