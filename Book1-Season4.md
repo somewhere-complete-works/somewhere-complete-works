@@ -48,7 +48,6 @@
 - Song 43 — [The Day After Everything](#song-43--the-day-after-everything)
 
 ---
----
 
 ### Song 1 — What Day Is It?
 
