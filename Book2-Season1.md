@@ -1666,121 +1666,7 @@ No retreat.
 
 ---
 
-### Song 16 — No Strategy
-
-[Narrator:  Jane — solo voice]
-
-[Carole Bellini and Gabriel Morvan at Strasbourg European Performance Institute, 23:47 ]
-
-[Intro]
-Level minus two.
-Private recovery wing.
-The biometric glass turns opaque.
-Outside, Strasbourg negotiates power.
-Inside, temperature fixed at eighteen degrees.
-Her pulse is not.
-
-[Verse 1]
-He tolerates cryotherapy at minus one hundred
-longer than the others.
-Pain, for him,
-has limits.
-She steps closer.
-Power, for her,
-rarely does.
-He does not look at her name.
-He looks at her breathing.
-She does not study his shoulders.
-She studies his stillness.
-
-[Pre-Chorus]
-No assistants.
-No advisors.
-No white garments of ritual.
-Just air
-and proximity.
-
-[Chorus]
-No strategy.
-No leverage.
-No calculation of consequence.
-He looks at her
-as if she were not a dynasty.
-She looks at him
-as if he were not a headline.
-And something
-gives way.
-
-[Verse 2]
-She has survived markets collapsing.
-He has survived bones breaking.
-Neither flinches easily.
-Her hand rests against his chest.
-She does not bury desire.
-He does not mistake restraint for weakness.
-The distance between them
-reduces itself.
-
-[Pre-Chorus 2]
-He does not want her capital.
-She does not want his trophies.
-Good.
-
-[Chorus]
-No strategy.
-No reputation shield.
-No protective distance.
-Their bodies respond
-before their reputations do.
-They are not performing.
-They are not negotiating.
-They are choosing
-to stop resisting
-what is obvious.
-
-[Bridge]
-Tomorrow,
-Eleusis returns to Greece.
-Tomorrow,
-elections tighten.
-Tomorrow,
-their names belong
-in separate columns.
-Tonight,
-she is not Bellini della Torre.
-He is not Morvan the final scorer.
-They are pulse.
-They are heat.
-They are gravity refusing distance.
-
-[Final Chorus_ 1]
-No strategy.
-No strategy.
-No leverage.
-
-[Instrumental]
-
-[Final Chorus _2 ]
-No strategy.
-Because she has fought wars already.
-Because he has broken himself already.
-Because when everything in life
-is structured,
-choosing instinct
-is rebellion.
-
-[Outro]
-23:59.
-The biometric door seals.
-No alerts triggered.
-Just breath
-against skin.
-No witnesses.
-No retreat.
-
----
-
-### Song 17 — Jane Writes Nothing Down
+### Song 16 — Jane Writes Nothing Down
 
 [Narrator: Jane — solo voice ]
 
@@ -1899,7 +1785,7 @@ is intentional.
 
 ---
 
-### Song 18 — Permission Expired, Parts 1 & 2 (3:33)
+### Song 17 — Permission Expired, Parts 1 & 2 (3:33)
 
 Permission Expired, 
 Part1, Instrumental
@@ -2054,7 +1940,7 @@ that recognized him.
 
 ---
 
-### Song 19 — The Woman Older Than Him
+### Song 18 — The Woman Older Than Him
 
 (5:49  [Instrumental])
 
@@ -2200,7 +2086,7 @@ to go back.
 
 ---
 
-### Song 20 — The Street
+### Song 19 — The Street
 
 [Narrator: Jane — solo voice]
 
@@ -2398,7 +2284,7 @@ been removed.
 
 ---
 
-### Song 21 — Wrong Man
+### Song 20 — Wrong Man
 
 [Narrator: Jane — solo voice]
 
@@ -2581,7 +2467,7 @@ They did not.
 
 ---
 
-### Song 22 — First Night Inside
+### Song 21 — First Night Inside
 
 [Narrator: unknow — and many  voices]
 
@@ -2765,7 +2651,7 @@ than losing.
 
 ---
 
-### Song 23 — No Strategy II (The Quiet Decision) 
+### Song 22 — No Strategy II (The Quiet Decision) 
 
 (Narrator: Jane — solo voice)
 
@@ -2904,7 +2790,7 @@ that is enough.
 
 ---
 
-### Song 24 — What Remains
+### Song 23 — What Remains
 
 (Narrator: Jane — solo voice)
 
@@ -3027,7 +2913,7 @@ for it.
 
 ---
 
-### Song 25 — Carole Watches the Field
+### Song 24 — Carole Watches the Field
 
 (Narrator: Jane — solo voice)
 
@@ -3168,7 +3054,7 @@ this will not reach.
 
 ---
 
-### Song 26 — The Offer is Never Spiritual (Part I et II)
+### Song 25 — The Offer is Never Spiritual (Part I et II)
 
 Part I (Progressive Psychedelic Art Rock  - Cinematic Transitional Soundscape)
 
@@ -3322,7 +3208,7 @@ having to name it.
 
 ---
 
-### Song 27 — Eleusis Attempts the capture
+### Song 26 — Eleusis Attempts the capture
 
 (female & male voices :  unknown narrators)
 
@@ -3482,7 +3368,7 @@ without him.
 
 ---
 
-### Song 28 — The Golden Age
+### Song 27 — The Golden Age
 
 (Voices female and male (uncredited))
 
@@ -3586,7 +3472,7 @@ to go.
 
 ---
 
-### Song 29 — The Show That Chose him
+### Song 28 — The Show That Chose him
 
 (Narrators: Jane — solo voice +   Marek + Elise)
 
@@ -3698,7 +3584,7 @@ ask why.
 
 ---
 
-### Song 30 — Eleusis Wants a Face
+### Song 29 — Eleusis Wants a Face
 
 (Narrator: Jane — solo voice)
 
@@ -3815,7 +3701,7 @@ been noticed.
 
 ---
 
-### Song 31 — The Kitchen That Never Ends
+### Song 30 — The Kitchen That Never Ends
 
 [voice —unknown narrator]
 
@@ -3934,7 +3820,7 @@ was supposed to resist him.
 
 ---
 
-### Song 32 — What Comes Back Isn't Wrong
+### Song 31 — What Comes Back Isn't Wrong
 
 (Narrator: Unknown narrator)
 
@@ -4055,7 +3941,7 @@ Continuity.
 
 ---
 
-### Song 33 — The President’s House
+### Song 32 — The President’s House
 
 (Narrator: Elise)
 
@@ -4187,7 +4073,7 @@ would find easier to keep.
 
 ---
 
-### Song 34 — The Weight of Quiet People
+### Song 33 — The Weight of Quiet People
 
 (Narrator: Elise)
 
@@ -4318,7 +4204,7 @@ for peace.
 
 ---
 
-### Song 35 — The Chosen Man (Installed)
+### Song 34 — The Chosen Man (Installed)
 
 (Narrator: Elise)
 
@@ -4496,7 +4382,7 @@ to love more easily.
 
 ---
 
-### Song 36 — The Structures were stable
+### Song 35 — The Structures were stable
 
 (Narrator : Gyu Young)
 
@@ -4762,7 +4648,7 @@ continuity.
 
 ---
 
-### Song 37 — Richard Understands the Trap
+### Song 36 — Richard Understands the Trap
 
 (Narrators: Richard — solo voice +  Solène)
 
@@ -4929,7 +4815,7 @@ to miss it.
 
 ---
 
-### Song 38 — No Strategy III (Stolen Hours)
+### Song 37 — No Strategy III (Stolen Hours)
 
 (Narrator: Jane — solo voice)
 
@@ -5065,7 +4951,7 @@ nothing feels unfinished.
 
 ---
 
-### Song 39 — The Archive
+### Song 38 — The Archive
 
 [Narrator: Jo — solo voice]
 
@@ -5275,7 +5161,7 @@ something remained unfound.
 
 ---
 
-### Song 40 — Version 3: No Center
+### Song 39 — Version 3: No Center
 
 [Narrator: Aymeric]
 
@@ -5446,7 +5332,7 @@ of my own map.
 
 ---
 
-### Song 41 — The Street With Drones
+### Song 40 — The Street With Drones
 
 [Narrator: Unknow]
 
@@ -5703,7 +5589,7 @@ The ceremony did not.
 
 ---
 
-### Song 42 — The Morning After Refusal
+### Song 41 — The Morning After Refusal
 
 (Narration : Jane./unknow voice)
 
@@ -5833,7 +5719,7 @@ was different.
 
 ---
 
-### Song 43 — The Structures Were Not Enough
+### Song 42 — The Structures Were Not Enough
 
  (Narration : Jane)
 
@@ -5985,10 +5871,7 @@ and understood that surviving would no longer be enough.
 
 ---
 
-### Song 44 — The Door That Opened
-
-
-
+### Song 43 — The Door That Opened
 
 [Narrator: Jane]
 
