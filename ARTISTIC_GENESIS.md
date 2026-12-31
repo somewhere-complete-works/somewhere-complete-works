@@ -122,6 +122,26 @@ The two expressions are complementary:
 | AI-Augmented Musical Storytelling | The artistic process and human–AI collaboration |
 | AI-Assisted Narrative Musical Saga | The structure, continuity and scale of the resulting work |
 
+### AI-Augmented Musical Saga
+
+The term **AI-Augmented Musical Saga** encompasses various forms of long-form musical storytelling developed with the assistance of artificial intelligence, including musical audio fiction, concept albums, virtual operas and serialized musical narratives.
+
+Within this broader category, the **AI-Assisted Narrative Musical Saga** describes a specific artistic approach in which interconnected songs constitute the successive chapters of a continuous narrative.
+
+Somewhere, initiated by Sébastien Loiret on January 29, 2025, and developed through a sustained creative collaboration with ChatGPT, illustrates this approach.
+
+This distinction is proposed as a contribution to the understanding and classification of emerging artistic forms, rather than as an established universal classification.
+
+### Saga musicale amplifiée par IA et saga musicale narrative assistée par IA
+
+La **saga musicale amplifiée par IA** englobe différentes formes de narration musicale de longue durée faisant intervenir l'intelligence artificielle.
+
+La **saga musicale narrative assistée par IA** constitue une approche plus spécifique, dans laquelle les chansons interconnectées deviennent les chapitres successifs d'un récit continu.
+
+Somewhere, initiée par Sébastien Loiret le 29 janvier 2025 et développée à travers une collaboration créative durable avec ChatGPT, illustre cette approche artistique.
+
+*Terminological clarification — December 31, 2026.*
+
 ---
 
 ## 6. Artistic Methodology
