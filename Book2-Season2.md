@@ -4656,7 +4656,7 @@ And for today, that was enough.
 
 ---
 
-### Song 34 — No Crown Can Own a Human  Soul
+### Song 30 — No Crown Can Own a Human  Soul
 
 (Narrator : Jane)
 
@@ -4852,7 +4852,7 @@ That held the keys?
 
 ---
 
-### Song 35 — A Summer from Another Life
+### Song 31 — A Summer from Another Life
 
 (Narrator : Emma)
 
@@ -5000,7 +5000,7 @@ when none of us are here?
 
 ---
 
-### Song 36 — The Price of Peace
+### Song 32 — The Price of Peace
 
 (Narrator : Jane)
 
@@ -5136,6 +5136,841 @@ A letter waited there for Helena:
 But who will answer for our dead?”
 
 Outside, the town kept dancing.
+
+---
+
+### Song 33 — When Nobody Is Watching
+
+(Narrator : Jane)
+
+[Intro]
+The war was over.
+The numbers had changed.
+People who once had filled the streets
+No longer called his name.
+
+Helena called Vera Cross.
+
+“We need to talk about the Chosen.”
+
+[Verse 1]
+Vera brought the latest figures,
+Public trust and falling views.
+
+“They needed someone to believe in.
+Now they need something they can use.”
+
+Helena closed the presentation.
+
+“There won't be another Chosen One.”
+
+Vera asked about her future.
+Helena smiled.
+
+“I have other plans for you.”
+
+[Verse 2]
+That evening, in their living room,
+Vera told him what they'd planned.
+
+“You'll keep the house and your investments.
+Nothing changes there.”
+
+Lucas looked at his reflection,
+At the scar upon his arm.
+
+“Do you mind?”
+“Mind what?”
+“Not being married to the Chosen?”
+
+She kissed him lightly.
+
+“Times have changed.”
+
+[Chorus]
+Who do you see
+When you look at me?
+The man you know,
+Or who I used to be?
+
+Everybody has a story,
+Everybody thinks they know.
+But who are we
+When nobody is watching?
+
+Where do all those faces go?
+
+[Verse 3]
+Helena announced the ending.
+Lucas said he welcomed it.
+
+Emma's face remained on buildings,
+Though she'd left that world behind.
+
+Some remembered him with kindness.
+Some had other things to say.
+
+“Twenty years old, already wealthy.”
+
+“While we lost our homes and jobs.”
+
+Private gifts and growing investments,
+Not a penny drawn from tax.
+
+Still, the families of the murdered
+Asked who'd gained from Aimé's reign.
+
+Lucas read about his fortune,
+Then went back to sleep again.
+
+[Instrumental Transition]
+
+[Verse 4]
+Sophie cooked his favorite dinner.
+Marc asked what he'd do next year.
+
+Rex dropped a ball beside his chair.
+Lucas threw it down the hall.
+
+Helena called her sister Mara.
+
+“Keep an eye on him for me.”
+
+Mara knew a place worth seeing,
+Something Lucas might enjoy.
+
+[Chorus]
+Who do you see
+When you look at me?
+The man you know,
+Or who I used to be?
+
+Everybody has a story,
+Everybody thinks they know.
+But who are we
+When nobody is watching?
+
+Where do all those faces go?
+
+[Verse 5]
+At Carole's institute,
+A woman moved her newborn fingers,
+Grown from cells within her skin.
+
+She touched a glass of frozen water.
+
+“Cold,” she said.
+
+And laughed again.
+
+Beyond the glass, a patient stood,
+His eyes closed in an empty room.
+
+Yet every object moving near him
+Formed a shape within his mind.
+
+No light.
+No sound.
+No image.
+
+A sense no human had been born with,
+Learning how to live inside a brain.
+
+Lucas stepped a little closer.
+
+“Can I try that?”
+
+Carole smiled.
+
+[Instrumental Break]
+
+[Bridge]
+He came back the following morning,
+Learning how the signals flowed.
+Asking why a nerve remembered
+Something it had never known.
+
+He signed up as a volunteer.
+
+Carole told Gyu-Young that night.
+
+“Does he know how this will look?”
+
+“He came to see the science.”
+
+“Helena won't see it that way.”
+
+[Breakdown]
+By morning, all the headlines asked:
+
+Has Lucas changed his side?
+
+The former Chosen joining Carole,
+The woman who had stood against Aimé.
+
+Some opponents welcomed him.
+Others questioned Carole's wealth.
+
+Vera read the news at breakfast.
+
+“Do you realize what you've done?”
+
+Lucas put his coffee down.
+
+“I haven't joined anyone.”
+
+[Final Chorus]
+Who do you see
+When you look at me?
+The man you know,
+Or who I used to be?
+
+Everybody has a story,
+Everybody thinks they know.
+But who are we
+When nobody is watching?
+
+Where do all those faces go?
+
+Let them talk,
+Let them wonder.
+Let tomorrow come and see.
+
+There's a world I haven't touched yet,
+There's a life ahead of me.
+
+[Outro]
+That evening,
+Vera dressed for another reception.
+
+Lucas stayed behind.
+
+He had a book about the senses,
+Rex asleep beside his feet.
+
+Across the city,
+New alliances were forming.
+Old accusations found new voices.
+
+Some believed he'd changed his allegiance.
+
+He had only changed
+What he wanted to do.
+
+[Final Question]
+Where do all those faces go?
+
+[Voice Fracture]
+[Instrumental: long decaying tape drone]
+
+---
+
+### Song 34A — They Went Further Than Us (1)
+
+part I : 0rigins and the Discovery
+
+(Narrator : Jane)
+
+[Intro — Intimate, mysterious]
+Five glasses on a table,
+An unfinished conversation,
+The fragrance of an opened bottle,
+The warmth of old affection.
+
+Hana noticed Elias looked tired.
+He held her hand a little longer.
+
+Elias raised his glass and said,
+“Eight hundred and ninety-two years between us.”
+Kenji looked at the unopened wine:
+“And we still can't agree on which one we should drink.”
+
+Beyond the glass, a shadow moved—
+A whale passed through the darkness.
+A hundred and fifty meters beneath the Pacific Ocean,
+It was the year twenty-four fifty,
+And Hana had returned from somewhere else.
+
+[Verse I — The Five]
+Elias Montgomery, one hundred and ninety-four,
+Explored the roads civilizations never took.
+Ruth Halévy, from France, studied what we fail to see
+When we divide what lives together.
+Darya Farahani, born in Tehran,
+Looked for properties no separate part possessed alone.
+Kenji Takahashi, from Japan,
+Developed ways to sense beyond our inherited senses.
+And Hana Vance, born in Kyrgyzstan,
+Had lived through love, revolutions, and grief,
+Studying how a human life could become another kind of life.
+They were the five remaining Supreme Decision-Makers.
+Before anything else, they were friends.
+
+[Verse II — The Contest & Eleusis]
+A century before that evening,
+Elias and an old friend had shaped the early road:
+What if the limits of our knowledge
+Were not the limits of the world?
+Not more information alone,
+But new relations between the known.
+From those decades came the Creativity Contest:
+Could other lives transform the way we understand?
+On September first, twenty-four forty-three,
+The great experiment began.
+Richard became the Chosen One, Emma became a mother in Inox.
+Aymeric helped design the passage,
+Unaware of who had first conceived it.
+Yet within the institutions, another ambition rose:
+Not how experience could enlarge a mind,
+But how identity might be selected and copied.
+One founding friend had crossed between those worlds.
+After the Contest, Eleusis arose.
+Before the medical crisis, Jo watched the archives change:
+A melody escaped its source,
+A garden grew beyond the place they thought they'd built.
+
+[Chorus — Expansive]
+How far can knowledge go
+Beyond the boundaries of the known?
+How much remains invisible
+To everything we've learned to see?
+Can a mind discover something
+That its language cannot hold?
+Can we learn to ask a question
+No one has yet learned to ask?
+
+[Verse III — V4 & The Unwatched View]
+Feedback meant to regulate began to amplify.
+Breathing and circulation faltered.
+The others returned in March, twenty-four forty-five.
+Six months later, Emma opened her eyes.
+Aymeric tried again—V1, V2, V3.
+Two thousand profiles, then Marek:
+No center could be found.
+Perhaps the limits belonged to the map.
+
+With Gyu-Young, whom he'd met in Japan,
+Two independent minds, with Carole's help,
+Beyond the reach of Eleusis,
+They built V4.
+Emma and Marek entered without medical crisis.
+Emma's neural patterns echoed the old records.
+No dying brain was needed, and the Garden returned.
+
+Hana found herself remembering incompatible lives.
+Back at the Workshop, her testimony came first,
+Before the records could reshape her memories.
+Gyu-Young opened a record:
+“When none of you was watching,
+The city was still represented from another point of view.”
+No fourth human. No fourth camera.
+Yet another perspective appeared within the data.
+
+[Chorus — Expansive]
+How far can knowledge go
+Beyond the boundaries of the known?
+How much remains invisible
+To everything we've learned to see?
+Can a mind discover something
+That its language cannot hold?
+Can we learn to ask a question
+No one has yet learned to ask?
+
+[Outro — Return beneath the ocean]
+The dinner plates were taken away.
+Elias leaned toward Hana; Darya asked to see the records.
+Kenji recognized two names he had not heard together for years.
+Outside, the whale had disappeared.
+Inside, Hana shared the findings she was permitted to reveal.
+Three human lives had entered,
+But in the data stood another point of view—
+And no one knew if anyone was looking.
+
+[Instrumental ending — Unresolved]
+
+---
+
+### Song 34B — They Went Further Than Us (2)
+
+part II : The Scientific Debate and the Recognition
+
+(Narrator : Jane)
+
+(Intro — Continuation]
+A hundred and fifty meters beneath the Pacific Ocean.
+The same five glasses. The same five friends.
+Hana had finished her account. For a moment, no one spoke.
+Then Darya broke the silence:
+“Let us begin with what they actually found.”
+
+[Verse I — Elias & Ruth]
+There were the records, the memories, and the models—
+And these were not the same.
+Elias studied the unlived city, its avenues and hidden rooms:
+“Find the traces of what would have happened before.
+A city that never stood on Earth could still possess a history—
+But where would that history come from?”
+Ruth considered Aurora and an unknown child in the Garden:
+“What if the memory did not precede the meeting?
+What if the meeting was where the memory began?”
+Darya nodded: “That explains how new memories form.
+It does not explain the unknown child.”
+“Exactly,” Ruth answered. “One question has become two.”
+
+[Verse II — Kenji & Darya]
+Kenji turned toward the records:
+“If a perspective can exist before a person occupies it,
+Must it belong to someone before it becomes their experience?”
+A model could reconstruct a view from an empty place.
+A viewpoint was not proof of subjective awareness.
+Darya spoke of emergence:
+“Water does not need to be conscious to produce a wave.
+An unexplained response is not proof that someone is responding.”
+Could shared information explain the extra view?
+Had independent clocks confirmed the order of events?
+She wanted predictions made in advance,
+Independent records of the same event.
+
+[Chorus I — The limits of the known]
+How far can knowledge go
+Beyond the boundaries of the known?
+Not by giving every mystery a name before its cause is found,
+Not by closing every doorway that our instruments cannot explain,
+But by finding where our knowledge ends,
+And learning how to look again.
+
+[Verse III — Hana & The Four Explanations]
+Hana had buried her first child, danced through forty summers,
+And watched generations grow.
+Her biological past remained one past,
+Yet other lived experiences had transformed her.
+“I know which life brought me to this table.
+I no longer know if it is the only life that made me who I am.”
+Elias reached for her hand.
+They weighed familiar mechanisms, emergent organization,
+A consciousness arising there or already present,
+And the possible limits of their categories.
+Ruth raised her hand: “What if we are explaining
+Different aspects of the same phenomenon?”
+Darya answered: “Being compatible does not make them true.”
+“Of course,” Ruth replied. “But it changes what we need to test.”
+
+[Bridge — The Recognition]
+Separate the witnesses, preserve the records.
+Let competing models predict different outcomes.
+Kenji spoke of two students he had known in Japan,
+Aymeric and Gyu-Young,
+Who had gone beyond the architecture of the Contest
+Without knowing who imagined it.
+They had made the Garden accessible
+To research without a medical emergency.
+Elias rose slowly from his chair:
+“We thought we understood which questions would come next.”
+He looked at Hana, a smile crossing his tired face:
+“We were wrong. They went further than us.”
+
+[Grand Chorus]
+They went further than us.
+Beyond the roads we had imagined,
+Beyond the questions we had formed.
+They went further than us.
+Not because they found the final answer,
+But because they found another way to ask.
+And in the presence of the unknown, they did not turn away.
+
+[Outro — Beyond the Glass]
+Darya raised her glass:
+“Extraordinary work. Its explanation remains open.”
+Hana suggested inviting the two researchers.
+Kenji smiled. No decision was made.
+The ocean moved against the windows. The wine remained.
+Elias closed his eyes a moment; Hana held his hand.
+Five human beings beneath the ocean—not masters of creation,
+Not owners of the truth.
+And somewhere far above them, two researchers continued working.
+They went further than us.
+How wonderful to live long enough to see it.
+
+[Extended instrumental outro]
+
+---
+
+### Song 35 — What Lives Between Us
+
+[Intro]
+Paris opened its windows again.
+The trains were full, the cafés alive.
+Children returned to forgotten playgrounds.
+
+Helena had brought an end to the war.
+For many, that was reason enough.
+But some were still waiting for the truth.
+
+[Verse 1]
+Hana had returned to Emma and Marek.
+They shared a meal beside the trees.
+
+“A hundred and fifty years,” Marek said,
+“And you still haven't learned to cook?”
+
+“I've had better things to do.”
+
+Emma laughed.
+
+Then another laughter answered hers.
+
+A child complaining,
+A man calling someone's name,
+An unfinished conversation,
+A woman crying behind a wall.
+
+[Verse 2]
+They followed the sound into a room.
+Two chairs, an open window,
+A blue coat with a single red button.
+
+Nobody was there.
+
+Emma reached for the empty chair.
+
+She didn't see the woman's memories.
+She didn't become the woman.
+She felt something that seemed to exist
+Between two people she had never met.
+
+The tenderness of ordinary mornings,
+The freedom to disagree,
+An unfinished sentence
+Someone else already understood.
+
+Marek felt the absence.
+Hana felt the years they had shared.
+
+None could tell where the feeling belonged.
+
+[Chorus]
+What lives between us?
+What no eyes can see?
+Something that belongs to you,
+Something that belongs to me.
+
+Or something we have never known,
+That neither of us owns alone.
+
+What lives between us?
+
+[Verse 3]
+Lina designed sensory systems for humanoids.
+Her husband's name was on Aimé's final list.
+That morning, the recovered records
+Confirmed his death.
+
+Later, speaking to a journalist,
+She described the coat, the room,
+And the words she'd spoken alone:
+
+Gyu-Young found the interview.
+Three accounts, recorded separately,
+All before its broadcast.
+
+“Why her?” Aymeric asked.
+“Thousands have lost someone.”
+
+“Hundreds of fragments.
+Hers is the first we've identified.”
+
+Coincidence remained possible.
+
+[Verse 4]
+David was home with both his daughters.
+Aurora drew two children in the grass.
+
+“Who's that beside you?”
+“My friend.”
+“What's her name?”
+“I don't know. Can we go back?”
+
+Geneviève looked at the picture.
+
+“Everyone asks if that girl was real.
+Nobody asks if Aurora was real to her.”
+
+David wondered if they were translating
+Something that had never been a language.
+
+He missed Emma.
+
+[Verse 5]
+Across Paris, the families gathered.
+They wanted names, records and trials.
+Some supported Helena.
+Others wanted Eleusis gone.
+
+Allies of those condemned by Aimé
+Now held Helena responsible.
+Former allies deserted her.
+Old loyalties returned in silence.
+
+“People are beginning to live again,”
+Helena told her sister.
+
+“Some are still waiting to bury their dead.”
+
+“I know, Mara.”
+
+“Then how much longer must they wait?”
+
+Helena had no simple answer.
+
+[Chorus]
+What lives between us?
+What no eyes can see?
+Something that belongs to you,
+Something that belongs to me.
+
+Or something we have never known,
+That neither of us owns alone.
+
+What lives between us?
+
+[Bridge]
+Inside the Garden, laughter became light.
+Rain suspended a thousand conversations.
+
+Emma felt a friendship taking shape
+Between strangers she could not see.
+
+Marek perceived the distance between them.
+Hana sensed something neither could describe.
+
+Not their thoughts.
+Not their memories.
+Perhaps not even their emotions.
+
+Something between them.
+
+At the Workshop, Aymeric gripped the table.
+
+“Are you all right?”
+
+“The room moved. I didn't.”
+
+Gyu-Young brought him a chair.
+
+[Breakdown]
+Then came the shouting.
+Broken windows.
+Frightened faces on the evening news.
+
+Two sides blamed each other.
+The wounded reached Carole's hospitals.
+Lucas helped wherever he could.
+
+David called the Workshop.
+Aurora waited beside him.
+Geneviève watched the news.
+
+[Final Verse]
+Inside the Garden, the horizon opened.
+
+Thousands of ordinary lives appeared
+Within an unfolding field of light.
+
+Friends laughing on a train.
+A father teaching his daughter to dance.
+Two lovers reconciling.
+An old man saying goodbye.
+
+Emma perceived their relationships together,
+Without one existence drowning out another.
+
+No single human emotion
+Could contain what she experienced.
+
+Marek fell silent.
+Hana reached for Emma's hand.
+
+Gyu-Young whispered:
+
+“Are they feeling what the Garden shows them?”
+
+Aymeric looked at the recordings.
+
+“Or is it showing us what it feels?”
+
+[Final Chorus]
+What lives between us?
+What no eyes can see?
+Something that belongs to you,
+Something that belongs to me.
+
+Beyond the body, beyond the name,
+Nothing here quite feels the same.
+
+What lives between us?
+What have we never known?
+
+[Outro]
+Emma wanted to go home.
+
+Across Paris,
+Mara tried to reach her sister.
+
+No answer.
+
+[Brief Silence]
+
+We had asked whether the Garden was conscious.
+
+Now we had another question.
+
+What does it feel like
+to feel
+as something other than human?
+
+[Instrumental Coda]
+
+---
+
+### Song 36 — A Word Divided
+
+(Narrator : Jo)
+
+[Intro – spoken]
+A city held its breath between two names.
+The morning came, but no one knew whose word to follow.
+
+[Verse 1]
+They laid the missing names across the table,
+asked who signed the orders, who looked away.
+Helena stayed seated through the questions,
+said the peace could not survive her leaving.
+Some remembered what she’d ended.
+Some remembered who was gone.
+
+[Pre-Chorus]
+One side called the vote a verdict,
+one side called it theft.
+By dawn, two voices claimed the same ground,
+and neither would step back.
+
+[Chorus]
+Who speaks for us when the world divides?
+Who keeps a promise when the law takes sides?
+They draw a future on a map tonight;
+we’re the ones who have to live inside.
+Who speaks for us?
+Who hears us now?
+Who gets to say what tomorrow allows?
+
+[Verse 2]
+Some came asking justice, some came hungry
+for the power they had watched slip away.
+Others had spent years waiting for the city
+to vanish from the ledger and the page.
+Across the border, old companions
+found themselves beneath opposing flags.
+The streets learned how quickly trust can turn,
+how fear can make a home feel far.
+
+[Chorus]
+Who speaks for us when the world divides?
+Who keeps a promise when the law takes sides?
+They draw a future on a map tonight;
+we’re the ones who have to live inside.
+Who speaks for us?
+Who hears us now?
+Who gets to say what tomorrow allows?
+
+[Verse 3]
+A machine stood beside a patient
+while two commands arrived at once.
+A century of living couldn’t help her
+when the treatment she depended on was locked.
+All that learning, all those seasons—
+still, a day was never guaranteed.
+
+[Bridge I]
+Carole opened every clinic.
+Gabriel made the routes align.
+Lucas stayed beside the patients,
+learned what books could not provide.
+Solène felt a small life turning;
+Richard held her hand through fear.
+When Helena called, Mara answered.
+Sisters still, with distance here.
+
+[Verse 4]
+Far away, the old agreements waited:
+shared work, and room for each to choose.
+Could they make a bond beyond the borders,
+strong enough for different truths?
+She had once believed that power
+had to gather in one hand.
+Now she saw another kind of future:
+many voices making one stand.
+
+[Chorus – variation]
+Who speaks for us when the world divides?
+Who keeps a promise when the law takes sides?
+We don’t need one past to make a choice;
+we can build tomorrow with a different voice.
+Who speaks for us?
+Who hears us now?
+Who could bring us together somehow?
+
+[Verse 5 – extended development]
+It was Eleusis that was breaking,
+its own Council torn in two.
+Aimé had given the orders.
+Who had known and let them through?
+Victor lived while others vanished,
+and the families still asked why.
+No court had settled their questions,
+no peace had silenced their cries.
+
+Beyond the borders, nations chose their sides.
+Delorme stood by France's own laws.
+But somewhere between the broken alliances,
+another possibility was taking form.
+
+[Chorus]
+Who speaks for us when the world divides?
+Who keeps a promise when the law takes sides?
+They draw a future on a map tonight;
+we’re the ones who have to live inside.
+Who speaks for us?
+Who hears us now?
+Who gets to say what tomorrow allows?
+
+[Bridge II – emotional crescendo]
+Her name was Gyu-Young.
+She spoke with Carole and Élise.
+Aymeric's dizzy spells had not gone away.
+
+She had dreamed of governing
+long before the world was torn.
+Now the old agreements held a promise:
+a political world yet to be born.
+
+Not one culture, not one nation,
+not one history imposed on all.
+Different peoples, different voices,
+choosing together who would govern them all.
+
+[Final Chorus – powerful and emotional]
+Who speaks for us when the world divides?
+Who keeps a promise when the law takes sides?
+We don't need one past to make a choice;
+we can build tomorrow with a different voice.
+
+[Outro – sung]
+The world was coming apart.
+Gyu-Young was already asking
+what could still be held together.
+
+
+
 
 
 
