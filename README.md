@@ -88,8 +88,13 @@ They document the artistic development of Somewhere without asserting an indepen
 #### Season 4
 - [Season 4](Book1-Season4.md)
 
-#### Season 5
-- [Season 5](Book2-Season1.md)
+### Book 2
+
+#### Season 1
+- [Season 1](Book2-Season1.md)
+
+#### Season 2
+- [Season 2](Book2-Season2.md)
 
 ---
 
